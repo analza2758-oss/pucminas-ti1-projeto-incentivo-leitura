@@ -1,8 +1,16 @@
  <div align="center">
 
-# 📚 LEITURA EM JOGO
-### Sistema de Incentivo à Leitura com Gamificação
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=38&duration=3000&pause=1000&color=9B8AFF&center=true&vCenter=true&width=850&height=75&lines=INCENTIVO+%C3%80+LEITURA" />
 
+<h3>Sistema de Gamificação com Arduino</h3>
+
+<p>
+  Tecnologia aplicada à educação e ao desenvolvimento do hábito da leitura.
+</p>
+
+</div>
+
+---
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=21&duration=3000&pause=1000&color=7C6CFF&center=true&vCenter=true&width=650&lines=Tecnologia+que+incentiva+o+conhecimento.;Cada+leitura+%C3%A9+uma+conquista.;Leia.+Participe.+Evolua." alt="Animação de apresentação"/>
 
 <br/>
