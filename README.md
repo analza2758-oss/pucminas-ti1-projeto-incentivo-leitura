@@ -122,7 +122,7 @@ O circuito foi desenvolvido e simulado no Tinkercad, reunindo os componentes nec
 ### APRESENTAÇÃO DE SLIDES
 
 <p align="center">
-  <a href="docs/Apresentacao.pdf">
+  <a href="docs/Sistema%20de%20Incentivo%20%C3%A0%20Leitura%20%E2%80%94%20Projeto%20Integrador%20de%20TI%20I%20%E2%80%93%20Programa%C3%A7%C3%A3o%20(2).pdf">
     <img src="https://img.shields.io/badge/ACESSAR%20APRESENTAÇÃO-00B8C8?style=for-the-badge" alt="Acessar apresentação">
   </a>
 </p>
@@ -163,7 +163,7 @@ Todos os materiais desenvolvidos durante o projeto estão organizados nesta seç
     <td>
       **Apresentação**
       <br>Slides utilizados para apresentar a proposta e o desenvolvimento do projeto.
-      <br><a href="docs/Apresentacao.pdf">ACESSAR DOCUMENTO</a>
+      <br><a href="docs/Sistema%20de%20Incentivo%20%C3%A0%20Leitura%20%E2%80%94%20Projeto%20Integrador%20de%20TI%20I%20%E2%80%93%20Programa%C3%A7%C3%A3o%20(2).pdf">ACESSAR DOCUMENTO</a>
     </td>
   </tr>
   <tr>
