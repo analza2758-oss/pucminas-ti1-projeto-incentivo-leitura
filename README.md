@@ -119,6 +119,14 @@ O circuito foi desenvolvido e simulado no Tinkercad, reunindo os componentes nec
   </a>
 </p>
 
+### APRESENTAÇÃO DE SLIDES
+
+<p align="center">
+  <a href="docs/Apresentacao.pdf">
+    <img src="https://img.shields.io/badge/ACESSAR%20APRESENTAÇÃO-00B8C8?style=for-the-badge" alt="Acessar apresentação">
+  </a>
+</p>
+
 ---
 
 <a id="documentação"></a>
@@ -179,8 +187,16 @@ Todos os materiais desenvolvidos durante o projeto estão organizados nesta seç
 O programa foi desenvolvido em **C++ para Arduino**, reunindo a leitura dos sensores, o processamento dos comandos e o controle dos componentes eletrônicos.
 
 <p align="center">
-  <a href="src/projeto_incentivo_leitura.ino">
-    <img src="https://img.shields.io/badge/CONSULTAR%20CÓDIGO-FONTE-00B8C8?style=for-the-badge&logo=arduino&logoColor=white" alt="Consultar código-fonte">
+  <a href="src/C%C3%B3digoFonte_projeto_incentivo_leitura.ino">
+    <img src="https://img.shields.io/badge/ACESSAR%20CÓDIGO--FONTE-9B59B6?style=for-the-badge&logo=arduino&logoColor=white" alt="Acessar código-fonte">
+  </a>
+</p>
+
+### EXPLICAÇÃO DO CÓDIGO
+
+<p align="center">
+  <a href="src/circuito_leitura.cpp">
+    <img src="https://img.shields.io/badge/ACESSAR%20EXPLICAÇÃO-00B8C8?style=for-the-badge" alt="Acessar explicação do código">
   </a>
 </p>
 
