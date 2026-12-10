@@ -164,7 +164,7 @@ A interação com o programa acontece por meio do Monitor Serial.
 
 **Pitch de apresentação**
 
-[🎬 Assistir ao pitch](LINK_DO_PITCH)
+[🎬 Assistir ao pitch]([▶ Assistir ao pitch](assets/SISTEMA%20DE%20INCENTIVO%20%C3%80%20LEITURA.mp4))
 
 </div>
 
