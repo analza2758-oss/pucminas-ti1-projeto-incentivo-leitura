@@ -1,24 +1,20 @@
 <!-- BANNER ANIMADO -->
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17152E,35:552A83,70:9B45B8,100:00C2D7&height=230&section=header&text=SISTEMA%20DE%20INCENTIVO%20À%20LEITURA&fontSize=27&fontColor=FFFFFF&fontAlignY=38&desc=TECNOLOGIA%20%7C%20EDUCAÇÃO%20%7C%20GAMIFICAÇÃO&descSize=14&descAlignY=58&animation=fadeIn" width="100%" alt="Sistema de Incentivo à Leitura">
 </p>
-
 <!-- IDENTIDADE VISUAL -->
-
 <p align="center">
   <img src="https://img.shields.io/badge/PUC%20MINAS-TI%20I-9B59B6?style=for-the-badge">
   <img src="https://img.shields.io/badge/PROJETO-INTEGRADOR-00B8C8?style=for-the-badge">
   <img src="https://img.shields.io/badge/ODS-04-FFC857?style=for-the-badge">
 </p>
-
 <p align="center">
   <strong>Uma nova forma de transformar a leitura em uma experiência interativa.</strong>
 </p>
 
----
+⸻
 
-## NAVEGAÇÃO
+NAVEGAÇÃO
 
 <p align="center">
   <a href="#sobre-o-projeto">SOBRE</a> •
@@ -32,15 +28,13 @@
   <a href="#equipe">EQUIPE</a>
 </p>
 
----
+⸻
 
-<a id="sobre-o-projeto"></a>
+01 — SOBRE O PROJETO
 
-## 01 — SOBRE O PROJETO
+A tecnologia pode transformar a maneira como aprendemos. Pensando nisso, desenvolvemos o Sistema de Incentivo à Leitura, um projeto que une programação, eletrônica e gamificação para estimular a criação e a continuidade do hábito da leitura.
 
-A tecnologia pode transformar a maneira como aprendemos. Pensando nisso, desenvolvemos o **Sistema de Incentivo à Leitura**, um projeto que une programação, eletrônica e gamificação para estimular a criação e a continuidade do hábito da leitura.
-
-Desenvolvido na disciplina de **TI I – Programação**, da PUC Minas, o projeto propõe uma experiência interativa na qual os participantes acompanham seu progresso por meio de pontuações, bônus e rankings.
+Desenvolvido na disciplina de TI I – Programação, da PUC Minas, o projeto propõe uma experiência interativa na qual os participantes acompanham seu progresso por meio de pontuações, bônus e rankings.
 
 <p align="center">
   <img src="https://img.shields.io/badge/LEITURA-9B59B6?style=flat-square">
@@ -48,23 +42,19 @@ Desenvolvido na disciplina de **TI I – Programação**, da PUC Minas, o projet
   <img src="https://img.shields.io/badge/GAMIFICAÇÃO-FFC857?style=flat-square">
 </p>
 
-<a id="problema-e-solução"></a>
+02 — PROBLEMA E SOLUÇÃO
 
-## 02 — PROBLEMA E SOLUÇÃO
-
-### O desafio
+O desafio
 
 A leitura é fundamental para a aprendizagem, mas nem sempre desperta o interesse das pessoas. A falta de estímulo e de mecanismos de acompanhamento pode tornar a construção desse hábito mais difícil.
 
-### Nossa solução
+Nossa solução
 
 Utilizar recursos tecnológicos e elementos de gamificação para tornar o acompanhamento da leitura mais dinâmico, incentivando os participantes a estabelecer metas e reconhecer sua evolução.
 
----
+⸻
 
-<a id="como-funciona"></a>
-
-## 03 — COMO FUNCIONA?
+03 — COMO FUNCIONA?
 
 O sistema combina um circuito eletrônico com um programa desenvolvido em C++ para Arduino.
 
@@ -95,23 +85,20 @@ O sistema combina um circuito eletrônico com um programa desenvolvido em C++ pa
   </tr>
 </table>
 
----
+⸻
 
-<a id="demonstração"></a>
-
-## 04 — DEMONSTRAÇÃO DO PROJETO
+04 — DEMONSTRAÇÃO DO PROJETO
 
 O circuito foi desenvolvido e simulado no Tinkercad, reunindo os componentes necessários para o funcionamento da proposta.
 
 <p align="center">
   <img src="assets/circuito.png" width="90%" alt="Circuito eletrônico do Sistema de Incentivo à Leitura">
 </p>
-
 <p align="center">
   <sub>CIRCUITO ELETRÔNICO — TINKERCAD</sub>
 </p>
 
-### APRESENTAÇÃO EM VÍDEO
+APRESENTAÇÃO EM VÍDEO
 
 <p align="center">
   <a href="assets/SISTEMA%20DE%20INCENTIVO%20%C3%80%20LEITURA.mp4">
@@ -119,7 +106,15 @@ O circuito foi desenvolvido e simulado no Tinkercad, reunindo os componentes nec
   </a>
 </p>
 
-### APRESENTAÇÃO DE SLIDES
+PROJETO NO TINKERCAD
+
+<p align="center">
+  <a href="https://www.tinkercad.com/things/dyzKhTfku37-projeto-4-ti">
+    <img src="https://img.shields.io/badge/ACESSAR%20PROJETO%20NO%20TINKERCAD-1477D1?style=for-the-badge" alt="Acessar projeto no Tinkercad">
+  </a>
+</p>
+
+APRESENTAÇÃO DE SLIDES
 
 <p align="center">
   <a href="docs/Sistema%20de%20Incentivo%20%C3%A0%20Leitura%20%E2%80%94%20Projeto%20Integrador%20de%20TI%20I%20%E2%80%93%20Programa%C3%A7%C3%A3o%20(2).pdf">
@@ -127,11 +122,9 @@ O circuito foi desenvolvido e simulado no Tinkercad, reunindo os componentes nec
   </a>
 </p>
 
----
+⸻
 
-<a id="documentação"></a>
-
-## 05 — DOCUMENTAÇÃO
+05 — DOCUMENTAÇÃO
 
 Todos os materiais desenvolvidos durante o projeto estão organizados nesta seção.
 
@@ -178,13 +171,11 @@ Todos os materiais desenvolvidos durante o projeto estão organizados nesta seç
   </tr>
 </table>
 
----
+⸻
 
-<a id="código-fonte"></a>
+06 — CÓDIGO-FONTE
 
-## 06 — CÓDIGO-FONTE
-
-O programa foi desenvolvido em **C++ para Arduino**, reunindo a leitura dos sensores, o processamento dos comandos e o controle dos componentes eletrônicos.
+O programa foi desenvolvido em C++ para Arduino, reunindo a leitura dos sensores, o processamento dos comandos e o controle dos componentes eletrônicos.
 
 <p align="center">
   <a href="src/C%C3%B3digoFonte_projeto_incentivo_leitura.ino">
@@ -192,7 +183,7 @@ O programa foi desenvolvido em **C++ para Arduino**, reunindo a leitura dos sens
   </a>
 </p>
 
-### EXPLICAÇÃO DO CÓDIGO
+EXPLICAÇÃO DO CÓDIGO
 
 <p align="center">
   <a href="src/circuito_leitura.cpp">
@@ -200,13 +191,11 @@ O programa foi desenvolvido em **C++ para Arduino**, reunindo a leitura dos sens
   </a>
 </p>
 
----
+⸻
 
-<a id="tecnologias"></a>
+07 — TECNOLOGIAS E COMPONENTES
 
-## 07 — TECNOLOGIAS E COMPONENTES
-
-### Tecnologias
+Tecnologias
 
 <p align="center">
   <img src="https://img.shields.io/badge/ARDUINO-00979D?style=for-the-badge&logo=arduino&logoColor=white">
@@ -215,63 +204,59 @@ O programa foi desenvolvido em **C++ para Arduino**, reunindo a leitura dos sens
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
-### Componentes eletrônicos
+Componentes eletrônicos
 
-| COMPONENTE | IDENTIFICAÇÃO |
-|:--|:--|
-| Placa | Arduino |
-| Sensor | Sensor de inclinação |
-| Sensor | Sensor de movimento (PIR) |
-| Sensor | Sensor de luminosidade (LDR) |
-| Sinalização | LED RGB |
-| Movimento | Servo motor |
-| Áudio | Buzzer |
-| Entrada | Botão |
-| Ajuste | Potenciômetro |
+COMPONENTE	IDENTIFICAÇÃO
+Placa	Arduino
+Sensor	Sensor de inclinação
+Sensor	Sensor de movimento (PIR)
+Sensor	Sensor de luminosidade (LDR)
+Sinalização	LED RGB
+Movimento	Servo motor
+Áudio	Buzzer
+Entrada	Botão
+Ajuste	Potenciômetro
 
----
+⸻
 
-<a id="ods-4--educação-de-qualidade"></a>
-
-## 08 — ODS 4 | EDUCAÇÃO DE QUALIDADE
+08 — ODS 4 | EDUCAÇÃO DE QUALIDADE
 
 <p align="center">
   <img src="https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-04.jpg" width="155" alt="ODS 4 - Educação de Qualidade">
 </p>
 
-O projeto está alinhado ao **Objetivo de Desenvolvimento Sustentável 4**, da Organização das Nações Unidas, que busca promover uma educação inclusiva, equitativa e de qualidade.
+O projeto está alinhado ao Objetivo de Desenvolvimento Sustentável 4, da Organização das Nações Unidas, que busca promover uma educação inclusiva, equitativa e de qualidade.
 
 Nossa proposta utiliza a tecnologia como ferramenta de incentivo à leitura e de estímulo à aprendizagem.
 
----
+⸻
 
-<a id="equipe"></a>
-
-## 09 — EQUIPE DE DESENVOLVIMENTO
+09 — EQUIPE DE DESENVOLVIMENTO
 
 <p align="center">
   <img src="https://img.shields.io/badge/EQUIPE-4%20INTEGRANTES-9B59B6?style=for-the-badge">
 </p>
 
-| INTEGRANTE |
-|:--|
-| Ana Luiza Martins Pereira |
-| Bianca Karoline Quaresma |
-| Larissa Beatriz Miranda de Oliveira |
-| Yan Costa Matos |
+INTEGRANTE
 
-**Instituição:** PUC Minas  
-**Disciplina:** TI I – Programação  
-**Projeto:** Sistema de Incentivo à Leitura
+Ana Luiza Martins Pereira
 
----
+Bianca Karoline Quaresma
+
+Larissa Beatriz Miranda de Oliveira
+
+Yan Costa Matos
+
+Instituição: PUC Minas
+Disciplina: TI I – Programação
+Projeto: Sistema de Incentivo à Leitura
+
+⸻
 
 <!-- RODAPÉ ANIMADO -->
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17152E,50:552A83,100:00B8C8&height=130&section=footer&animation=fadeIn" width="100%" alt="Rodapé">
 </p>
-
 <p align="center">
   <strong>TECNOLOGIA, CRIATIVIDADE E EDUCAÇÃO.</strong>
   <br>
